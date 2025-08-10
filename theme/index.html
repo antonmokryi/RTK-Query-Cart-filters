@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик товарів</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+
+    <div class="container">
+
+        <main>
+            <section class="products">
+                <div class="section-header">
+                    <h2><i class="fas fa-laptop"></i> Каталог товарів</h2>
+                    <div class="filters">
+                        <select class="filter-select">
+                            <option>Усі категорії</option>
+                            <option>iPhone</option>
+                            <option>MacBook</option>
+                            <option>iPad</option>
+                            <option>Аксесуари</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>За замовчуванням</option>
+                            <option>За ціною ↑</option>
+                            <option>За ціною ↓</option>
+                            <option>За популярністю</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-badge">Новинка</div>
+                        <div class="product-image">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL2lQaG9uZS9pUGhvbmUgMTUvR3JlZW4vMS5wbmc6MTAwMDoxMDAw.webp" alt="iPhone 15">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>iPhone 15</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(127)</span>
+                            </div>
+                            <p class="price">
+                                <span class="current-price">99 990 ₴</span>
+                                <span class="old-price">109 990 ₴</span>
+                            </p>
+                            <form method="post" action="#" class="add-to-cart-form">
+                                <input type="hidden" name="product_id" value="1">
+                                <input type="hidden" name="product_name" value="iPhone 15">
+                                <input type="hidden" name="product_price" value="99990">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-cart-plus"></i>
+                                    У кошик
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-badge sale">-15%</div>
+                        <div class="product-image">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL01hYy9NYWNCb29rIEFpci9NMi9BaXIgMTUgMjAyMy9NaWRuaWdodC9tYmExNS1taWRuaWdodC1nYWxsZXJ5MS0yMDIzMDYuanBlZzoxMDAwOjEwMDA.webp" alt="MacBook Air">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>MacBook Air</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(89)</span>
+                            </div>
+                            <p class="price">
+                                <span class="current-price">129 990 ₴</span>
+                                <span class="old-price">149 990 ₴</span>
+                            </p>
+                            <form method="post" action="#" class="add-to-cart-form">
+                                <input type="hidden" name="product_id" value="2">
+                                <input type="hidden" name="product_name" value="MacBook Air">
+                                <input type="hidden" name="product_price" value="129990">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-cart-plus"></i>
+                                    У кошик
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-badge popular">Хіт</div>
+                        <div class="product-image">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL0FwcGxlIEFpclBvZHMvQWlyUG9kcyBQcm8gMiB0eXBlQy9NVEpWMy5qcGVnOjEwMDA6MTAwMA.webp" alt="AirPods Pro">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                <button class="favorite-btn"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>AirPods Pro</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(234)</span>
+                            </div>
+                            <p class="price">
+                                <span class="current-price">24 990 ₴</span>
+                            </p>
+                            <form method="post" action="#" class="add-to-cart-form">
+                                <input type="hidden" name="product_id" value="3">
+                                <input type="hidden" name="product_name" value="AirPods Pro">
+                                <input type="hidden" name="product_price" value="24990">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-cart-plus"></i>
+                                    У кошик
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL2lQYWQvaVBhZCBBaXIgNiAoMjAyNCkvaVBBZCBBaXIgMTEvUHVycGxlL1B1cnBsZS5wbmc6MTAwMDoxMDAw.webp" alt="iPad Air">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>iPad Air</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <p class="price">
+                                <span class="current-price">69 990 ₴</span>
+                            </p>
+                            <form method="post" action="#" class="add-to-cart-form">
+                                <input type="hidden" name="product_id" value="4">
+                                <input type="hidden" name="product_name" value="iPad Air">
+                                <input type="hidden" name="product_price" value="69990">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-cart-plus"></i>
+                                    У кошик
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL0FwcGxlIFdhdGNoL0FwcGxlIFdhdGNoIDkvTWlkbmlnaHQvMTY5NDU5MjQyMi0xLmpwZzoxMDAwOjEwMDA.webp" alt="Apple Watch Series 9">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Apple Watch Series 9</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(78)</span>
+                            </div>
+                            <p class="price">
+                                <span class="current-price">44 990 ₴</span>
+                            </p>
+                            <form method="post" action="#" class="add-to-cart-form">
+                                <input type="hidden" name="product_id" value="5">
+                                <input type="hidden" name="product_name" value="Apple Watch Series 9">
+                                <input type="hidden" name="product_price" value="44990">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-cart-plus"></i>
+                                    У кошик
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L9Ce0YDQuNCz0ZbQvdCw0LvRjNC90ZYg0LDQutGB0LXRgdGD0LDRgNC4IEFwcGxlL9Ce0YDQuNCz0ZbQvdCw0LvRjNC90ZYg0LDQutGB0LXRgdGD0LDRgNC4INC00LvRjyBNYWMv0J7RgNC40LPRltC90LDQu9GM0L3RliDQutC70LDQstGW0LDRgtGD0YDQuCDRgtCwINC80LjRiNGWL01hZ2ljIE1vdXNlIChVU0LigJFDKS9NWEs1My5qcGVnOjEwMDA6MTAwMA.webp" alt="Magic Mouse">
+                            <div class="product-overlay">
+                                <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                                <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Magic Mouse</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(92)</span>
+                            </div>
+                            <p class="price">
+                                <span class="current-price">8 990 ₴</span>
+                            </p>
+                            <form method="post" action="#" class="add-to-cart-form">
+                                <input type="hidden" name="product_id" value="6">
+                                <input type="hidden" name="product_name" value="Magic Mouse">
+                                <input type="hidden" name="product_price" value="8990">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-cart-plus"></i>
+                                    У кошик
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cart">
+                <div class="cart-header">
+                    <h2><i class="fas fa-shopping-cart"></i> Кошик</h2>
+                    <div class="cart-stats">
+                        <span class="items-count">3 товари</span>
+                    </div>
+                </div>
+                <div class="cart-content">
+                    <div class="cart-items">
+                        <div class="cart-item">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL2lQaG9uZS9pUGhvbmUgMTUgUHJvL0JsdWUgVGl0YW5pdW0vMS5wbmc6MTAwMDoxMDAw.webp" alt="iPhone 15">
+                            <div class="item-details">
+                                <h4>iPhone 15</h4>
+                                <p class="item-price">99 990 ₴</p>
+                            </div>
+                            <div class="item-quantity">
+                                <form method="post" action="#" class="quantity-form">
+                                    <input type="hidden" name="product_id" value="1">
+                                    <input type="hidden" name="action" value="decrease">
+                                    <button type="submit" class="btn-quantity">-</button>
+                                </form>
+                                <span class="quantity">1</span>
+                                <form method="post" action="#" class="quantity-form">
+                                    <input type="hidden" name="product_id" value="1">
+                                    <input type="hidden" name="action" value="increase">
+                                    <button type="submit" class="btn-quantity">+</button>
+                                </form>
+                            </div>
+                            <div class="item-total">99 990 ₴</div>
+                            <form method="post" action="#" class="remove-form">
+                                <input type="hidden" name="product_id" value="1">
+                                <input type="hidden" name="action" value="remove">
+                                <button type="submit" class="btn-remove">✕</button>
+                            </form>
+                        </div>
+
+                        <div class="cart-item">
+                            <img src="https://fopi.ua/images/Y2F0YWxvZy9Qcm9kdWN0L0FwcGxlINGC0LXRhdC90ZbQutCwL0FwcGxlIEFpclBvZHMvQWlyUG9kcyBQcm8gMiB0eXBlQy9NVEpWMy5qcGVnOjEwMDA6MTAwMA.webp" alt="AirPods Pro">
+                            <div class="item-details">
+                                <h4>AirPods Pro</h4>
+                                <p class="item-price">24 990 ₴</p>
+                            </div>
+                            <div class="item-quantity">
+                                <form method="post" action="#" class="quantity-form">
+                                    <input type="hidden" name="product_id" value="3">
+                                    <input type="hidden" name="action" value="decrease">
+                                    <button type="submit" class="btn-quantity">-</button>
+                                </form>
+                                <span class="quantity">2</span>
+                                <form method="post" action="#" class="quantity-form">
+                                    <input type="hidden" name="product_id" value="3">
+                                    <input type="hidden" name="action" value="increase">
+                                    <button type="submit" class="btn-quantity">+</button>
+                                </form>
+                            </div>
+                            <div class="item-total">49 980 ₴</div>
+                            <form method="post" action="#" class="remove-form">
+                                <input type="hidden" name="product_id" value="3">
+                                <input type="hidden" name="action" value="remove">
+                                <button type="submit" class="btn-remove">✕</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="cart-summary">
+                        <div class="summary-row">
+                            <span>Товари (3 шт.):</span>
+                            <span>149 970 ₴</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Доставка:</span>
+                            <span>500 ₴</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Разом:</span>
+                            <span>150 470 ₴</span>
+                        </div>
+                        <form method="post" action="#" class="checkout-form">
+                            <button type="submit" class="btn btn-checkout">Оформити замовлення</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="empty-cart" style="display: none;">
+                    <p>Ваш кошик порожній</p>
+                    <p>Додайте товари з каталогу вище</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
