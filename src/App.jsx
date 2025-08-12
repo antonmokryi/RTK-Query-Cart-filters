@@ -1,6 +1,7 @@
 import Header from "./components/Header/Header.jsx";
 import Cart from "./components/Cart/Cart.jsx";
 import FilterBlock from "./components/FilterBlock/FilterBlock.jsx";
+import Products from "./components/Products/Products.jsx";
 
 function App() {
 
@@ -237,7 +238,7 @@ function App() {
                         </div>
                     </div>
                 </div>
-
+                <Products/>
             </section>
             <Cart/>
         </div>
