@@ -1,6 +1,10 @@
 import React from 'react';
+import {useDispatch, useSelector} from "react-redux";
+import {toggleCart} from "../Cart/cartSlice.js";
 
 const Header = () => {
+    const cart = useSelector((state) => state.cart);
+    const dispatch = useDispatch();
     return (
         <header className="header">
             <div className="container">
@@ -14,10 +18,10 @@ const Header = () => {
                             <i className="fas fa-search"></i>
                             <input type="text" placeholder="Пошук товарів..."/>
                         </div>
-                        <div className="cart-icon">
+                        <button onClick={()=>dispatch(toggleCart())} className="cart-icon">
                             <i className="fas fa-shopping-cart"></i>
-                            <span className="cart-count">3</span>
-                        </div>
+                            <span className="cart-count">{cart.items.length}</span>
+                        </button>
                     </div>
                 </div>
             </div>
