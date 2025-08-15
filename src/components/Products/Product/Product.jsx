@@ -1,6 +1,9 @@
 import React from 'react';
+import {useDispatch} from "react-redux";
+import {addToCart} from "../../Cart/cartSlice.js";
 
 const Product = ({product}) => {
+    const dispatch = useDispatch();
     return (
         <>
             <div className="product-card">
@@ -34,15 +37,22 @@ const Product = ({product}) => {
                             <span className="old-price">{product.originalPrice} ₴</span>
                         )}
                     </p>
-                    <form method="post" action="#" className="add-to-cart-form">
-                        <input type="hidden" name="product_id" value={product.id}/>
-                        <input type="hidden" name="product_name" value={product.name}/>
-                        <input type="hidden" name="product_price" value={product.price}/>
-                        <button type="submit" className="btn btn-primary">
+                    {/*<form method="post" action="#" className="add-to-cart-form">*/}
+                    {/*    <input type="hidden" name="product_id" value={product.id}/>*/}
+                    {/*    <input type="hidden" name="product_name" value={product.name}/>*/}
+                    {/*    <input type="hidden" name="product_price" value={product.price}/>*/}
+                        <button type="submit" className="btn btn-primary" onClick={()=>dispatch(addToCart({
+                            id: product.id,
+                            name: product.name,
+                            img: product.image,
+                            quantity: 1,
+                            price: product.price,
+                            sumQuantity: product.price
+                        }))}>
                             <i className="fas fa-cart-plus"></i>
                             У кошик
                         </button>
-                    </form>
+                    {/*</form>*/}
                 </div>
             </div>
         </>
