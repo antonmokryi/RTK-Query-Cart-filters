@@ -9,11 +9,12 @@ function App() {
     return (
         <div className="container">
             <Header/>
+            {isActive && <Cart/>}
             <section className="products">
                 <FilterBlock/>
                 <Products/>
             </section>
-            {isActive && <Cart/>}
+
         </div>
     )
 }
