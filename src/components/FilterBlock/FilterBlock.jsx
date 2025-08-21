@@ -1,12 +1,17 @@
 import React from 'react';
 import {useDispatch} from "react-redux";
 import {setFilterCategory} from "./FIlterCategory.js";
+import { useGetOptionsQuery} from "./SortOptions/sortOprions.js";
+import SortOptions from "./SortOptions/SortOptions.jsx";
 
 const FilterBlock = () => {
     const dispatch = useDispatch();
-    const handleChangeCategory = (e) =>{
+    const {data, isLoading, error} = useGetOptionsQuery()
+    const handleChangeCategory = (e) => {
         dispatch(setFilterCategory(e.target.value));
     }
+    if (isLoading) return <div>Loading...</div>;
+    if (error) return <div>Error: {error.message}</div>;
     return (
         <div className="section-header">
             <h2><i className="fas fa-laptop"></i> Каталог товарів</h2>
@@ -19,10 +24,9 @@ const FilterBlock = () => {
                     <option>Аксесуари</option>
                 </select>
                 <select className="filter-select">
-                    <option>За замовчуванням</option>
-                    <option>За ціною ↑</option>
-                    <option>За ціною ↓</option>
-                    <option>За популярністю</option>
+                    {data && (data.map(item => (
+                        <SortOptions item={item}/>
+                    )))}
                 </select>
             </div>
         </div>
