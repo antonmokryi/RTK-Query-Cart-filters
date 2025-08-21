@@ -25,7 +25,7 @@ const FilterBlock = () => {
                 </select>
                 <select className="filter-select">
                     {data && (data.map(item => (
-                        <SortOptions item={item}/>
+                        <SortOptions key={item.id} item={item}/>
                     )))}
                 </select>
             </div>

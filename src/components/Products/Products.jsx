@@ -6,17 +6,33 @@ import {useSelector} from "react-redux";
 const Products = () => {
     const {data, isLoading, error} = useGetProductsQuery()
     const activeFilterCategory = useSelector(state => state.filterCategory.activeFilter)
-    const filterProduct = activeFilterCategory === "Усі категорії" ? data : data.filter((item) => item.category === activeFilterCategory);
+    const searching = useSelector(state => state.search.name)
 
-    if(isLoading) return <div>Loading...</div>
-    if(error) return <div>Error: {error.message}</div>;
+    if (isLoading) return <div>Loading...</div>
+    if (error) return <div>Error: {error.message}</div>;
+    if (!data) return <div>Помилка Товару не знайдено</div>;
+    const processedProducts = data
+        .filter(data => {
+            if (activeFilterCategory === "Усі категорії") {
+                return true
+            }
+            return data.category === activeFilterCategory
+        })
+        .filter(data => {
+            return data.name.toLowerCase().includes(searching.toLowerCase())
+        })
+
     return (
         <ul className="product-grid">
-            {data &&(filterProduct.map((product) => (
-                <li key={product.id}>
-                    <Product product={product} />
-                </li>
-            )))}
+            {processedProducts.length > 0 ? (
+                processedProducts.map((product) => (
+                    <li key={product.id}>
+                        <Product product={product}/>
+                    </li>
+                ))
+            )
+                : <div>Товару з такою назвою не існує</div>
+            }
         </ul>
     );
 };
