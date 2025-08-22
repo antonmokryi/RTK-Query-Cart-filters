@@ -3,6 +3,7 @@ import {useDispatch} from "react-redux";
 import {setFilterCategory} from "./FIlterCategory.js";
 import { useGetOptionsQuery} from "./SortOptions/sortOprions.js";
 import SortOptions from "./SortOptions/SortOptions.jsx";
+import {setSort} from "./SortOptions/sortSlice.js";
 
 const FilterBlock = () => {
     const dispatch = useDispatch();
@@ -23,7 +24,7 @@ const FilterBlock = () => {
                     <option>iPad</option>
                     <option>Аксесуари</option>
                 </select>
-                <select className="filter-select">
+                <select className="filter-select" onChange={(e)=>dispatch(setSort(e.target.value))}>
                     {data && (data.map(item => (
                         <SortOptions key={item.id} item={item}/>
                     )))}
